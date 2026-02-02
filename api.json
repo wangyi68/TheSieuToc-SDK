@@ -1,0 +1,445 @@
+{
+  "info": {
+    "_postman_id": "e9e7f29b-945c-496d-8562-d7979f210f89",
+    "name": "Toàn bộ tài liệu API Thesieutoc.net",
+    "schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+    "toc": [],
+    "description": "\u003Chtml\u003E\u003Chead\u003E\u003C/head\u003E\u003Cbody\u003E\u003C/body\u003E\u003C/html\u003E",
+    "owner": "10086643",
+    "collectionId": "e9e7f29b-945c-496d-8562-d7979f210f89",
+    "publishedId": "2s9Y5SUjrf",
+    "public": true,
+    "customColor": {
+      "top-bar": "FFFFFF",
+      "right-sidebar": "303030",
+      "highlight": "FF6C37"
+    },
+    "publishDate": "2023-08-18T07:24:50.000Z"
+  },
+  "item": [
+    {
+      "name": "1.0 lấy chiết khấu thẻ cào",
+      "id": "e88f95e1-d2b9-434f-aacc-46b614271fb3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://thesieutoc.net/topup/discount/{taikhoan}",
+        "description": "\u003Ch1 id=\"lấy-toàn-bộ-chiết-khấu-thẻ-cào\"\u003E\u003Cstrong\u003ELấy toàn bộ chiết khấu thẻ cào!\u003C/strong\u003E\u003C/h1\u003E\n\u003Cp\u003E\u003Cstrong\u003E*bỏ phần {taikhoan} lấy chiết khấu mặc định\u003C/strong\u003E\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003E*Nhập {taikhoan} lấy chiết khấu riêng của tài khoản\u003Cbr /\u003EVD: topup/discount/thesieutoc (thesieutoc là tài khoản của bạn)\u003C/strong\u003E\u003C/p\u003E\n",
+        "urlObject": {
+          "protocol": "https",
+          "path": [
+            "topup",
+            "discount",
+            "{taikhoan}"
+          ],
+          "host": [
+            "thesieutoc",
+            "net"
+          ],
+          "query": [],
+          "variable": []
+        }
+      },
+      "response": [
+        {
+          "id": "a8b654ce-e3f0-4bde-9ab2-57a3e6577eeb",
+          "name": "lấy chiết khấu thẻ cào",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": "https://thesieutoc.net/topup/discount"
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Fri, 18 Aug 2023 09:04:43 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, private"
+            },
+            {
+              "key": "set-cookie",
+              "value": "XSRF-TOKEN=eyJpdiI6Ik80d1MwYkpuZWxiaWpnTVJvUnlVRmc9PSIsInZhbHVlIjoiM2d5d3pNR2luSmRPd2N1azNQcDdmMGJlRW1lMmhsanpVOXZvWG1kNStVRnhiSWl5SHZPcVprN2oxb3RoL3gvS01NQmREdGlab2MxMGZ2Q083Y3FPZUpKOFpremV3SzlZVE5jVEtlM1JGQTdRcUVmcnlLUGllTmJTTis1SVZNL2oiLCJtYWMiOiI1ODRkOTQzMGM5OGFmYmEyZGRmMGIxZWVlYTc0MTdhMjdkMGFkMTNlODVlY2RlNTE4NzcwM2M1M2JmNjQxYWU2IiwidGFnIjoiIn0%3D; expires=Fri, 18-Aug-2023 11:04:43 GMT; Max-Age=7200; path=/; samesite=lax"
+            },
+            {
+              "key": "set-cookie",
+              "value": "laravel_session=P00Fe5h0DQK5LqqUfCzmalnF3QCCSXukhdy9Ig35; expires=Fri, 18-Aug-2023 11:04:43 GMT; Max-Age=7200; path=/; httponly; samesite=lax"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "CF-Cache-Status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=PJ9%2F7TJwkoNI5AFShknhy5VqG7olGVl7LgnFakkeV7U%2BlCjtxrWF%2BtsTTE4b6XDTPsrZLPx5iXY%2BDODz8Vwqjhpb4aYRcrKM9t%2FrbTWOCT5As4SujLJ33A3nB9RVFPvA5Q%3D%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}"
+            },
+            {
+              "key": "NEL",
+              "value": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "7f88fdabdced191d-HKG"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "responseTime": null,
+          "body": "[\n    {\n        \"card_type\": \"Viettel\",\n        \"discount\": {\n            \"10000\": \"12\",\n            \"20000\": \"12\",\n            \"30000\": \"12\",\n            \"50000\": \"8\",\n            \"100000\": \"8\",\n            \"200000\": \"11\",\n            \"300000\": \"11\",\n            \"500000\": \"12.5\",\n            \"1000000\": \"12.5\"\n        }\n    },\n    {\n        \"card_type\": \"Mobifone\",\n        \"discount\": {\n            \"10000\": \"27\",\n            \"20000\": \"27\",\n            \"30000\": \"27\",\n            \"50000\": \"27\",\n            \"100000\": \"27\",\n            \"200000\": \"27\",\n            \"300000\": \"27\",\n            \"500000\": \"20\",\n            \"1000000\": \"20\"\n        }\n    },\n    {\n        \"card_type\": \"Vinaphone\",\n        \"discount\": {\n            \"10000\": \"13\",\n            \"20000\": \"13\",\n            \"30000\": \"13\",\n            \"50000\": \"13\",\n            \"100000\": \"13\",\n            \"200000\": \"13\",\n            \"300000\": \"13\",\n            \"500000\": \"13\",\n            \"1000000\": \"13\"\n        }\n    },\n    {\n        \"card_type\": \"Vietnamobile\",\n        \"discount\": {\n            \"10000\": \"15\",\n            \"20000\": \"15\",\n            \"30000\": \"15\",\n            \"50000\": \"15\",\n            \"100000\": \"15\",\n            \"200000\": \"15\",\n            \"300000\": \"15\",\n            \"500000\": \"15\",\n            \"1000000\": \"15\"\n        }\n    },\n    {\n        \"card_type\": \"Zing\",\n        \"discount\": {\n            \"10000\": \"18\",\n            \"20000\": \"18\",\n            \"30000\": \"18\",\n            \"50000\": \"18\",\n            \"100000\": \"18\",\n            \"200000\": \"18\",\n            \"300000\": \"18\",\n            \"500000\": \"18\",\n            \"1000000\": \"18\"\n        }\n    },\n    {\n        \"card_type\": \"Gate\",\n        \"discount\": {\n            \"10000\": \"30\",\n            \"20000\": \"30\",\n            \"30000\": \"30\",\n            \"50000\": \"30\",\n            \"100000\": \"30\",\n            \"200000\": \"30\",\n            \"300000\": \"30\",\n            \"500000\": \"30\",\n            \"1000000\": \"30\"\n        }\n    },\n    {\n        \"card_type\": \"Vcoin\",\n        \"discount\": {\n            \"10000\": \"30\",\n            \"20000\": \"30\",\n            \"30000\": \"30\",\n            \"50000\": \"30\",\n            \"100000\": \"30\",\n            \"200000\": \"30\",\n            \"300000\": \"30\",\n            \"500000\": \"30\",\n            \"1000000\": \"30\",\n            \"2000000\": \"30\",\n            \"5000000\": \"30\"\n        }\n    },\n    {\n        \"card_type\": \"Garena\",\n        \"discount\": {\n            \"10000\": \"25\",\n            \"20000\": \"25\",\n            \"30000\": \"25\",\n            \"50000\": \"25\",\n            \"100000\": \"25\",\n            \"200000\": \"25\",\n            \"300000\": \"25\",\n            \"500000\": \"25\",\n            \"1000000\": \"25\"\n        }\n    }\n]"
+        }
+      ],
+      "_postman_id": "e88f95e1-d2b9-434f-aacc-46b614271fb3"
+    },
+    {
+      "name": "1.1 Gửi thẻ cào lên hệ thống",
+      "id": "ca0e0137-8c50-436f-bbe3-a817d54cf072",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "APIkey",
+              "value": "16168681232",
+              "description": "\u003Cp\u003EAPI đã lấy từ website\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "mathe",
+              "value": "544535345",
+              "description": "\u003Cp\u003EMã số pin của thẻ cào\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "seri",
+              "value": "3213123123",
+              "description": "\u003Cp\u003Emã số serial của thẻ cào\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "Viettel",
+              "description": "\u003Cp\u003ELoại thẻ cào có các dạng (Lưu ý viết đúng cả hoa lẫn viết thường):\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "menhgia",
+              "value": "50000",
+              "description": "\u003Cp\u003EMệnh giá của thẻ cào (Số nguyên vd: 20000, 50000, 100000)\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "content",
+              "value": "1548845151",
+              "description": "\u003Cp\u003EMã đối chiếu với hệ thống (có thể tạo ra một chuỗi random không trùng nhau vd:\u003C/p\u003E\n",
+              "type": "text"
+            }
+          ]
+        },
+        "url": "https://thesieutoc.net/chargingws/v2",
+        "description": "\u003Ch1 id=\"method-gửi-thẻ-hỗ-trợ-cả-hai-phương-thức-là-post-và-get\"\u003E**Method gửi thẻ: Hỗ trợ cả hai phương thức là POST và GET.\u003C/h1\u003E\n\u003Cp\u003E**\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003ENhà Mang (Type):****{\u003C/strong\u003E\u003C/p\u003E\n\u003Cul\u003E\n\u003Cli\u003EViettel\u003C/li\u003E\n\u003Cli\u003EVinaphone\u003C/li\u003E\n\u003Cli\u003EMobifone\u003C/li\u003E\n\u003Cli\u003EZing\u003C/li\u003E\n\u003Cli\u003EVietnamobile\u003C/li\u003E\n\u003Cli\u003EVcoin\u003C/li\u003E\n\u003Cli\u003EGate\u003C/li\u003E\n\u003Cli\u003EGarena\u003C/li\u003E\n\u003C/ul\u003E\n\u003Cp\u003E}\u003C/p\u003E\n\u003Cul\u003E\n\u003Cli\u003E\u003Cp\u003Estatus:\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E54: Chưa Nhập API key\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E1: Sai Thông Tin API\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E3: tài khoản đã bị khóa\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E-1089: Thẻ Đang Bảo Trì\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E2: Thẻ đã được sử dụng trên hệ thống\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E56: Chưa Nhập Seri\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E55: Chưa Nhập Mã Thẻ\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E52: Chưa Chọn Mệnh Giá\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E00: Thẻ đã gửi lên hệ thống chờ xử lý!\u003C/p\u003E\n\u003C/li\u003E\n\u003Cli\u003E\u003Cp\u003E47: Lỗi không xác định\u003C/p\u003E\n\u003Cul\u003E\n\u003Cli\u003EMsg: là chuỗi thông báo kết quả gửi thẻ.\u003C/li\u003E\n\u003C/ul\u003E\n\u003C/li\u003E\n\u003C/ul\u003E\n",
+        "urlObject": {
+          "protocol": "https",
+          "path": [
+            "chargingws",
+            "v2"
+          ],
+          "host": [
+            "thesieutoc",
+            "net"
+          ],
+          "query": [],
+          "variable": []
+        }
+      },
+      "response": [
+        {
+          "id": "8f191bde-a64b-40d3-8ebe-c630563586f8",
+          "name": "https://thesieutoc.net/chargingws/v2?APIkey=16168687086419151098&mathe=114038038871791&seri=20000120210460 &type=Viettel&menhgia=10000&content=1232132131235354",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "APIkey",
+                  "value": "16168681232",
+                  "description": "API đã lấy từ website",
+                  "type": "text"
+                },
+                {
+                  "key": "mathe",
+                  "value": "544535345",
+                  "description": "Mã số pin của thẻ cào",
+                  "type": "text"
+                },
+                {
+                  "key": "seri",
+                  "value": "3213123123",
+                  "description": "mã số serial của thẻ cào",
+                  "type": "text"
+                },
+                {
+                  "key": "type",
+                  "value": "Viettel",
+                  "description": "Loại thẻ cào có các dạng (Lưu ý viết đúng cả hoa lẫn viết thường):",
+                  "type": "text"
+                },
+                {
+                  "key": "menhgia",
+                  "value": "50000",
+                  "description": "Mệnh giá của thẻ cào (Số nguyên vd: 20000, 50000, 100000)",
+                  "type": "text"
+                },
+                {
+                  "key": "content",
+                  "value": "1548845151",
+                  "description": "Mã đối chiếu với hệ thống (có thể tạo ra một chuỗi random không trùng nhau vd:",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": "https://thesieutoc.net/chargingws/v2"
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Fri, 18 Aug 2023 02:33:18 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, private"
+            },
+            {
+              "key": "set-cookie",
+              "value": "XSRF-TOKEN=eyJpdiI6IjJZSUVoNVBkYWJVWm5XcEN6QnJuVWc9PSIsInZhbHVlIjoiWmFRZjc0WVYzV0hBbms1WWJJV3NUMWZzbFBLTzNCSnZ1TlJJakw4cm9vRVNQcUxsTkVTbU91SGVsYWpDeEE4cDVJMlJ0MnJucGt0cFBWejNubWI0bHZGQ0lQdW41VzVvbnBMMXFYMTJiZ24ydS9Wd1Y3eEd4Mmdrc2ZnWXQ4UEMiLCJtYWMiOiIyMTdiZmI3MDk5ZDhmNTQ0YTQ1YjM1NmZmZTk0ZWEyMzFkY2Y0NzA0NDEzZmUzYjA3YjRiM2FlOGRhMzcyN2FiIiwidGFnIjoiIn0%3D; expires=Fri, 18-Aug-2023 04:33:18 GMT; Max-Age=7200; path=/; samesite=lax"
+            },
+            {
+              "key": "set-cookie",
+              "value": "laravel_session=bw0JmNyntzfVUsWYRz7JmnUpgzHQn3W6zsRux4gf; expires=Fri, 18-Aug-2023 04:33:18 GMT; Max-Age=7200; path=/; httponly; samesite=lax"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "CF-Cache-Status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=3cDCWkC2044CCxyTq3BW3O%2BFEDUTLYEvXZw4AvbSiEP9krfo7xIenCyTkMOnE%2BDp%2B3v%2BnZ7QY%2BHabNAWStR1yf1hRpHGM1bBwgvrJirmL3jEISoYvNYr6%2BkkX6NssL3GwA%3D%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}"
+            },
+            {
+              "key": "NEL",
+              "value": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "7f86c0503ad21061-HKG"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "responseTime": null,
+          "body": "{\n    \"status\": \"00\",\n    \"transaction_id\": \"1232132131235354\",\n    \"amount\": 10000,\n    \"title\": \"Thành công\",\n    \"msg\": \"Thẻ đã được gửi lên hệ thống vui lòng chờ xử lý\"\n}"
+        }
+      ],
+      "_postman_id": "ca0e0137-8c50-436f-bbe3-a817d54cf072"
+    },
+    {
+      "name": "1.2 Callback",
+      "id": "02542ebe-b11f-4629-a261-65ac42345ad4",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "status",
+              "value": "thanhcong",
+              "description": "\u003Cp\u003ECho biết trạng thái của thẻ cào: \u003C/p\u003E\n\u003Cul\u003E\n\u003Cli\u003Ethanhcong : Thẻ đúng.\u003C/li\u003E\n\u003Cli\u003Ethatbai : Thẻ sai.\u003C/li\u003E\n\u003Cli\u003Esaimenhgia Thẻ chọn sai mệnh giá.\u003C/li\u003E\n\u003C/ul\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "serial",
+              "value": "00000000",
+              "description": "\u003Cp\u003Eserial thẻ cào đã nhập thông tin (1.1)\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "pin",
+              "value": "0000000",
+              "description": "\u003Cp\u003Emã thẻ cào đã nhập thông tin (1.1)\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "card_type",
+              "value": "Viettel",
+              "description": "\u003Cp\u003ELoại nhà mạng đã nhập thông tin (1.1)\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "50000",
+              "description": "\u003Cp\u003EMệnh giá của thẻ cào (khi status là saimenhgia thì mệnh giá chính xác sẽ được cập nhật ở đây).\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "receive_amount",
+              "value": "50000",
+              "description": "\u003Cp\u003EMệnh giá chấp nhận cộng tiền!\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "real_amount",
+              "value": "48000",
+              "description": "\u003Cp\u003ESố tiền thực nhận sau khi trừ chiết khấu thẻ.\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "noidung",
+              "value": "Thẻ Thành Công",
+              "description": "\u003Cp\u003EThông báo chuỗi kết quả trả thẻ.\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "content",
+              "value": "15154545x",
+              "description": "\u003Cp\u003EMã đối chiếu đối soát phần thông tin đã gửi (1.1)\u003C/p\u003E\n",
+              "type": "text"
+            }
+          ]
+        },
+        "url": "tenmien.com/callback",
+        "description": "\u003Ch1 id=\"phương-thức-callback-postbody\"\u003E\u003Cstrong\u003EPhương thức callback POST/Body\u003C/strong\u003E\u003C/h1\u003E\n\u003Cp\u003E\u003Cstrong\u003E*Tạo Apikey cần điền trước callback, vui lòng điền chính xác Http hoặc https!\u003C/strong\u003E\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003E*Các hàm dưới đây sẽ trả callback dử liệu về đường link của quý khách!\u003C/strong\u003E\u003C/p\u003E\n",
+        "urlObject": {
+          "path": [
+            "callback"
+          ],
+          "host": [
+            "tenmien",
+            "com"
+          ],
+          "query": [],
+          "variable": []
+        }
+      },
+      "response": [],
+      "_postman_id": "02542ebe-b11f-4629-a261-65ac42345ad4"
+    },
+    {
+      "name": "1.3 kiểm tra trạng thái thẻ cào",
+      "id": "3e3577f6-0564-4a96-8d9b-86c65be6b723",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "APIkey",
+              "value": "12121",
+              "description": "\u003Cp\u003EApikey được khởi tạo tại website\u003C/p\u003E\n",
+              "type": "text"
+            },
+            {
+              "key": "content",
+              "value": "12121",
+              "description": "\u003Cp\u003Emã đối chiêu khi gửi lên hệ thống ở (1.1)\u003C/p\u003E\n",
+              "type": "text"
+            }
+          ]
+        },
+        "url": "thesieutoc.net/chargingws/status_card",
+        "description": "\u003Ch1 id=\"kiểm-tra-kết-quả-thẻ-cào\"\u003E\u003Cstrong\u003EKiểm tra kết quả thẻ cào!\u003C/strong\u003E\u003C/h1\u003E\n\u003Ch1 id=\"phương-thức-method-get-hoặc-post\"\u003E\u003Cstrong\u003E*Phương thức method: GET hoặc POST\u003C/strong\u003E\u003C/h1\u003E\n\u003Ch1 id=\"bảng-status\"\u003E\u003Cstrong\u003EBảng status:\u003C/strong\u003E\u003C/h1\u003E\n\u003Cul\u003E\n\u003Cli\u003E\"00\" -&gt; Thẻ thành công\u003C/li\u003E\n\u003Cli\u003E\"99\" -&gt; thẻ sai mệnh giá\u003C/li\u003E\n\u003Cli\u003E\"-10\" -&gt; thẻ sai\u003C/li\u003E\n\u003Cli\u003E\"-9\" -&gt; thẻ chờ duyệt\u003C/li\u003E\n\u003Cli\u003E\"2\" -&gt; lỗi không kiểm tra được!\u003C/li\u003E\n\u003C/ul\u003E\n\u003Cp\u003E\u003Cstrong\u003E*amount: mệnh giá thật của thẻ\u003C/strong\u003E\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003E*msg: Ghi chú tình trạng thẻ\u003C/strong\u003E\u003C/p\u003E\n",
+        "urlObject": {
+          "path": [
+            "chargingws",
+            "status_card"
+          ],
+          "host": [
+            "thesieutoc",
+            "net"
+          ],
+          "query": [],
+          "variable": []
+        }
+      },
+      "response": [],
+      "_postman_id": "3e3577f6-0564-4a96-8d9b-86c65be6b723"
+    }
+  ]
+}
